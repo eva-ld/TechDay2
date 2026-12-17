@@ -1,0 +1,2 @@
+# TechDay
+Abre la carpeta TechDay desde File > Open en Android Studio. Usa JDK 17 y SDK 35. El proyecto utiliza AGP 8.9.2 y Gradle 8.11.1. No se incluye el wrapper binario: si Android Studio no configura Gradle automáticamente, selecciona una instalación local de Gradle 8.11.1 en Settings > Build, Execution, Deployment > Build Tools > Gradle, o crea el wrapper con `gradle wrapper --gradle-version 8.11.1`. Sincroniza y ejecuta app. La imagen se ha recortado de la captura y puede sustituirse por otra PNG con el mismo nombre. No se ha compilado en el entorno de creación.
